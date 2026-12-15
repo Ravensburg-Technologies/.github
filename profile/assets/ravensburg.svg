@@ -4,12 +4,13 @@
 <style>
   @media (max-width: 605px), (max-height: 240px) { .signature { transform: scale(1.22); } }
   @media (prefers-reduced-motion: no-preference) {
+    /* Each line ripples for 640ms, leaving about 15s still after all 33 lines finish. */
     .raven path {
-      animation: ripple 640ms ease-in-out calc(100ms + var(--i) * 24ms) 1;
+      animation: ripple 16s ease-in-out calc(100ms + var(--i) * 24ms) infinite;
     }
     @keyframes ripple {
-      0%, 100% { opacity: 1 }
-      45% { opacity: .35 }
+      0%, 4%, 100% { opacity: 1 }
+      1.8% { opacity: .35 }
     }
   }
 </style>
