@@ -1,11 +1,11 @@
 <p>
   <a href="https://ravensburg-technologies.com/" aria-label="Visit the Ravensburg Technologies website">
     <picture>
-      <source media="(max-width: 439px)" width="100%" height="268" srcset="https://raw.githubusercontent.com/Ravensburg-Technologies/.github/05aafc88ed86e56853dd4d8ccd948dde03fe717f/profile/assets/ravensburg-mobile.svg">
-      <source media="(max-width: 640px), (min-width: 768px) and (max-width: 863px)" width="100%" height="380" srcset="https://raw.githubusercontent.com/Ravensburg-Technologies/.github/05aafc88ed86e56853dd4d8ccd948dde03fe717f/profile/assets/ravensburg-mobile.svg">
-      <source media="(max-width: 1011px)" width="100%" height="220" srcset="https://raw.githubusercontent.com/Ravensburg-Technologies/.github/05aafc88ed86e56853dd4d8ccd948dde03fe717f/profile/assets/ravensburg.svg">
-      <source media="(max-width: 1179px)" width="100%" height="282" srcset="https://raw.githubusercontent.com/Ravensburg-Technologies/.github/05aafc88ed86e56853dd4d8ccd948dde03fe717f/profile/assets/ravensburg.svg">
-      <img width="100%" height="338" src="https://raw.githubusercontent.com/Ravensburg-Technologies/.github/05aafc88ed86e56853dd4d8ccd948dde03fe717f/profile/assets/ravensburg.svg" alt="Ravensburg Technologies — Purpose-built software. Crafted to last. Mannheim, Germany.">
+      <source media="(max-width: 439px)" width="100%" height="268" srcset="https://raw.githubusercontent.com/Ravensburg-Technologies/.github/8657c4191d8286670e8b11eedf7c665df3d6ec39/profile/assets/ravensburg-mobile.svg">
+      <source media="(max-width: 640px), (min-width: 768px) and (max-width: 863px)" width="100%" height="380" srcset="https://raw.githubusercontent.com/Ravensburg-Technologies/.github/8657c4191d8286670e8b11eedf7c665df3d6ec39/profile/assets/ravensburg-mobile.svg">
+      <source media="(max-width: 1011px)" width="100%" height="220" srcset="https://raw.githubusercontent.com/Ravensburg-Technologies/.github/8657c4191d8286670e8b11eedf7c665df3d6ec39/profile/assets/ravensburg.svg">
+      <source media="(max-width: 1179px)" width="100%" height="282" srcset="https://raw.githubusercontent.com/Ravensburg-Technologies/.github/8657c4191d8286670e8b11eedf7c665df3d6ec39/profile/assets/ravensburg.svg">
+      <img width="100%" height="338" src="https://raw.githubusercontent.com/Ravensburg-Technologies/.github/8657c4191d8286670e8b11eedf7c665df3d6ec39/profile/assets/ravensburg.svg" alt="Ravensburg Technologies — Purpose-built software. Crafted to last. Mannheim, Germany.">
     </picture>
   </a>
 </p>
