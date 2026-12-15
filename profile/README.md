@@ -1,5 +1,5 @@
 <p>
-  <a href="https://ravensburg-technologies.com/">
+  <a href="https://ravensburg-technologies.com/" aria-label="Visit the Ravensburg Technologies website">
     <picture>
       <source media="(max-width: 439px)" width="100%" height="268" srcset="https://raw.githubusercontent.com/Ravensburg-Technologies/.github/main/profile/assets/ravensburg-mobile.svg">
       <source media="(max-width: 640px), (min-width: 768px) and (max-width: 863px)" width="100%" height="380" srcset="https://raw.githubusercontent.com/Ravensburg-Technologies/.github/main/profile/assets/ravensburg-mobile.svg">
