@@ -22,4 +22,4 @@ Run a padel tournament and play in it too. Share the draw and live standings wit
 
 ### [Work with me ↗](https://ravensburg-technologies.com/contact)
 
-Need a hand with a feature? I’ll build it with your team, from the database to the screen.
+Tell me what you’re building and where you could use a hand.
