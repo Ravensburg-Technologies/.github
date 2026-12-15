@@ -20,6 +20,4 @@ Draft a fantasy disc golf team and play against friends. Every birdie and bogey 
 
 Run a padel tournament and play in it too. Share the draw and live standings with one link.
 
-### [Work with me ↗](https://ravensburg-technologies.com/contact)
-
-Tell me what you’re building and where you could use a hand.
+**[Work with me ↗](https://ravensburg-technologies.com/contact)**
